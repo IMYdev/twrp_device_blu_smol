@@ -53,3 +53,6 @@ TW_INCLUDE_CRYPTO := true
 TW_INCLUDE_REPACKTOOLS := true
 #TW_SCREEN_BLANK_ON_BOOT := true
 TW_THEME := portrait_hdpi
+# The accelerometer reports ABS_X/ABS_Y, which minui treats as touch input:
+# ~100 phantom presses/s at screen center. Ignore it.
+TW_INPUT_BLACKLIST := "kxtj9_acc"
